@@ -9,30 +9,38 @@
 
   <section class="panel instructions">
     <h2>Instructions</h2>
-    <p>An operation like the attack on the <em>Aurora</em> needs orders. Aldeian intelligence believes
-      Belvaria did not send them through its own military channels. Instead, it rented the messaging
+    <p>An operation like the attack on the <em>Aurora</em> needs orders. 
+      Retrieving a direct order from the Bessarovian government could be proof of direct attack on <i>Aurora</i>.
+      Aldeian intelligence believes
+      Bessarovia did not send them through its own military channels. Instead, it rented the messaging
       service of a <strong>private, civilian satellite</strong>, so that nothing would point back to
-      the Belvarian state.</p>
+      the Bessarovian state.</p>
     <p>Aldeian intelligence has got hold of image files that this satellite sent down to Earth on
-      2 December 2026. HQ will not say how. The files are on a forensic workstation.</p>
+      2 December 2026.</p>
     <p>The satellite is a <strong>radar satellite</strong> (also called SAR). In December the Arctic is
       in <strong>polar night</strong>: the sun does not rise, and an ordinary camera sees nothing.
       A radar satellite sends out its own radio signal and records the echo, so it can see in the
       dark and through clouds. Ships show up as bright dots on the dark sea.</p>
-    <p>Like phone photos, satellite images carry hidden data called <strong>metadata</strong>. Use the
-      workstation's <code>exiftool</code> command to read it. Find the image taken at the time of the
-      source's account in challenge 03 (2 December, around <strong>21:10 UTC</strong>), then: 
+    <p> Find the image taken at on December 2nd, around <strong>21:10 UTC</strong>), then 
       find the <strong>position of the satellite</strong> (not of the ships) when it took the image.
-      If the satellite was overhead at that moment, it could also have relayed orders to the ships. </p>
+      If the satellite was directly over Aurora and the Bessarovian ship (found in challenge 3) at that moment, 
+      it could also have relayed orders to the Bessarovian ship. </p>
   
     <p>Flag format: latitude and longitude in <strong>decimal degrees, rounded to 2 decimals</strong>:
       <code>FLAG{latitude,longitude}</code>, for example <code>FLAG{12.34,56.78}</code></p>
   </section>
 
+  <section>
+    <h2>Investigation guidelines</h2>
+    <p>
+      <p>Like phone photos, satellite images carry hidden data called <strong>metadata</strong>. Use the <b>in-game foresincs workstation tool</b>,
+        specifically the <code>exiftool</code> command to read it. </p>
+    </p>
+  </section>
+
   <section class="panel">
     <h2>Evidence</h2>
     <ul class="resource-list">
-      <li><a href="../../forensics/index.html" target="_blank" rel="noopener noreferrer">Forensic workstation (terminal with the recovered satellite images)</a></li>
       <li><a href="evidence/ISB2_SAR_20261202T211014.jpg" target="_blank" rel="noopener noreferrer">View the recovered radar image of 2 December, evening (original file)</a></li>
     </ul>
   </section>
