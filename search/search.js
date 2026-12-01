@@ -32,7 +32,7 @@
     const raw = input.value.trim();
     welcome.hidden = !!raw;
     results.hidden = !raw;
-    document.title = raw ? `${raw} - Seekr Search` : 'Seekr | Search the web';
+    document.title = raw ? `${raw} - Otsima Search` : 'Otsima | Search the web';
     if (!raw) return;
     const q = parse(raw);
     const matches = pages.map((page,i) => ({page,i,rank:score(page,q)}))
