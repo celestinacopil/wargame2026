@@ -14,6 +14,8 @@
 
   <section class="panel">
     <h2>Backup: submit your code by hand</h2>
+    <p>Flag format: <code>FLAG{quarantine_suspiciousdomain} </code></p>
+    <p>Replace "suspicious domain" with the fake domain that helped you identify the phising email.</p>
     <form id="flag-form" hidden>
       <label for="objective">Select your objective</label>
       <select id="objective" required>
@@ -52,7 +54,7 @@
 // MailScope handoff. Challenge 2 loads this page in a hidden frame (?auto=1) after the
 // phishing message is reported. It sends the result through portal.js's own form, then
 // tells Challenge 2 what happened. portal.js is not changed.
-document.addEventListener("DOMContentLoaded", function () {
+window.addEventListener("load", function () {
   "use strict";
   if (location.search.indexOf("auto=1") === -1 || window.parent === window) return;
 
