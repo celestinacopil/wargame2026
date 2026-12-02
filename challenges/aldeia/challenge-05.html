@@ -37,6 +37,13 @@
         specifically the <code>exiftool</code> command to read it. </p>
     </p>
   </section>
+  <section>
+    <h2>Extra challenge</h2>
+    <p>You are trying to communicate with the whistleblower, but you learn that he is running from Bessarovian authorities. You want to help him, but 
+    for that you need to find him. You have a satellite image of the place where his car was last seen, near an airport in a neighbouring country 
+      (remember to consult the map given in the context sheet to find out who the neighbours are). Find out the ICAO number 
+    of the airport by which he fled. This is a real map of a real airport. You should use <b>real GEOINT techniques and tools</b> for this challlenge.</p>
+  </section>
 
   <section class="panel">
     <h2>Evidence</h2>
@@ -84,6 +91,9 @@
 
         <option value="1">
           Flag 1: Latitude and longitude
+        </option>
+        <option value="2">
+          Flag 2: ICAO
         </option>
   
       </select>
@@ -150,7 +160,7 @@
   "remoteId": "challenge-05",
   "enabled": true,
   "validation": "remote",
-  "requiredFlags": 1,
+  "requiredFlags": 2,
   "feedback": "Correct. At 21:10 UTC on 2 December this civilian satellite was passing over the area, well within radio range of the two ships in its image: the Aurora and the vessel from challenge 03. It was in the right place at the right moment to relay orders. If its operator keeps a log of the messages it transmitted, that log could prove who gave them."
 }
 </script>
