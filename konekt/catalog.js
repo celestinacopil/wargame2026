@@ -8,6 +8,6 @@ window.KONEKT_CATALOG = [
     initials: "EV",
     description: "Vardos, Bessarovia · Vesta Advisory",
     file: "elena_varek.html",
-    aliases: ["Elena Varek", "Elena", "E. Varek"]
+    aliases: ["Elena Varek", "Elena", "Varek"]
   }
 ];
