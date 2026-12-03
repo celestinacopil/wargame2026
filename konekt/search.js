@@ -3,7 +3,7 @@
 
 (() => {
   const form = document.getElementById("konekt-form");
-  const input = document.getElementById("konekt-search");
+  const input = document.getElementById("url");
   const results = document.getElementById("searchResults");
   const feed = document.getElementById("konekt-feed");
 
