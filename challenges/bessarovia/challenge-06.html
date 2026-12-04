@@ -1,6 +1,46 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Bessarovia challenge 06 | Arctic Crisis</title><link rel="stylesheet" href="../../assets/style.css"><script src="../../assets/config.js" defer></script><script src="../../assets/portal.js" defer></script></head>
 <body data-page="challenge" data-role="bessarovia-cyber"><main class="container"><header class="masthead"><div><p class="eyebrow">Wargame 2026 / Arctic Crisis</p><a class="brand" href="../../index.html">ARCTIC CRISIS</a></div><button class="button" type="button" data-logout hidden>Exit space</button></header><a class="breadcrumb" href="../../teams/bessarovia-cyber.html">← Back to Bessarovia cyber space</a><p class="tag red">Bessarovia / Cyber / Challenge 06</p>
+
+<style>
+  #challenge-content[hidden],
+  #password-gate[hidden] {
+    display: none !important;
+  }
+</style>
+
+<section class="panel" id="password-gate">
+  <p class="tag blue">Aldeia / Cyber / Challenge 06</p>
+  <h1>Race to the evidence</h1>
+  <span class="badge">Locked</span>
+
+  <p>This challenge is currently locked. 
+     Enter the password provided by the organisers 
+     to begin.</p>
+
+  <form id="password-form">
+    <label for="challenge-password">Password</label>
+
+    <input
+      id="challenge-password"
+      type="password"
+      placeholder="Enter password"
+      autocomplete="off"
+      required
+    >
+
+    <div class="actions">
+      <button type="submit" class="button primary">
+        Unlock challenge
+      </button>
+    </div>
+
+    <p id="password-message" class="message" role="status"></p>
+  </form>
+</section>
+
+<div id="challenge-content" hidden>
+  
   <div class="actions"><a class="button" href="../../tools-bessarovia/index.html">Launch cyber tools ↗</a></div>
   <h1>Race to the evidence</h1><span class="badge">Available</span><section class="panel instructions">
      <h2>Instructions</h2>
@@ -85,7 +125,7 @@
       Accepted progress is also saved in this browser.
     </p>
   </section>
-
+</div> 
   <noscript>
     <p class="panel">
       Enable JavaScript to use this portal.
@@ -111,5 +151,32 @@
 }
 </script>   
 
-</script></body></html>
+<script>
+  (() => {
+    const PASSWORD = "AURORA47";
+
+    const form = document.getElementById("password-form");
+    const input = document.getElementById("challenge-password");
+    const message = document.getElementById("password-message");
+    const gate = document.getElementById("password-gate");
+    const content = document.getElementById("challenge-content");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (input.value.trim() === PASSWORD) {
+        gate.hidden = true;
+        content.hidden = false;
+      } else {
+        message.textContent = "Incorrect password. Try again.";
+        message.style.color = "#c0392b";
+        input.value = "";
+        input.focus();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
 
