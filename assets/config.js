@@ -4,9 +4,9 @@
 window.WARGAME = {
   storagePrefix: "wargame2026-v2:",
   roles: {
-    "aldeia-government": { name: "Aldeia | Government", password: "aldeia2026", page: "teams/aldeia-government.html", country: "Aldeia", cyber: false },
-    "aldeia-cyber": { name: "Aldeia | Cyber team", password: "aldeia2026", page: "teams/aldeia-cyber.html", country: "Aldeia", cyber: true },
-    "bessarovia-government": { name: "Bessarovia | Government", password: "bessarovia2026", page: "teams/bessarovia-government.html", country: "Bessarovia", cyber: false },
-    "bessarovia-cyber": { name: "Bessarovia | Cyber team", password: "bessarovia2026", page: "teams/bessarovia-cyber.html", country: "Bessarovia", cyber: true }
+    "aldeia-government": { name: "Aldeia | Government", password: "defend", page: "teams/aldeia-government.html", country: "Aldeia", cyber: false },
+    "aldeia-cyber": { name: "Aldeia | Cyber team", password: "defend", page: "teams/aldeia-cyber.html", country: "Aldeia", cyber: true },
+    "bessarovia-government": { name: "Bessarovia | Government", password: "havefun", page: "teams/bessarovia-government.html", country: "Bessarovia", cyber: false },
+    "bessarovia-cyber": { name: "Bessarovia | Cyber team", password: "havefun", page: "teams/bessarovia-cyber.html", country: "Bessarovia", cyber: true }
   }
 };
